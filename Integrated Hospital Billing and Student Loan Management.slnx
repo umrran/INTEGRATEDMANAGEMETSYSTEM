@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../IntegratedSystem/IntegratedSystem.vdproj" Type="Installer" />
+  <Project Path="IntegratedHS.vbproj" />
+</Solution>
